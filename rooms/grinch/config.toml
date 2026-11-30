@@ -4,7 +4,7 @@
 # A # may be prepended to any of the color values.
 
 [player]
-background.image = "./grinch_background3.jpg"
+background.image = "./grinch_background4.jpg"
 background.color = "70DE31" # Does nothing if image is set
 clock.color = "000000" # Color of the actual minute:second counter text
 clock.remaining.color = "FFFFFF" # Color of the "Time Remaining" text
@@ -42,5 +42,5 @@ text.color = "1A1A1A"
 default.amount = 5
 remaining.color = "FFFFFF" # Color of "Hints Remaining" text
 amount.color = "FFFFFF" # Color of the number next to "Hints Remaining: "
-color = "FFFFFF" # Color of the hints when they appear
+color = "000000" # Color of the hints when they appear
 select.color = "4FC6E0" # Color of the hint when its selected in the hint menu
