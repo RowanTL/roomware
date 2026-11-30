@@ -7,7 +7,7 @@
 background.image = "./grinch_background4.jpg"
 background.color = "70DE31" # Does nothing if image is set
 clock.color = "000000" # Color of the actual minute:second counter text
-clock.remaining.color = "FFFFFF" # Color of the "Time Remaining" text
+clock.remaining.color = "000000" # Color of the "Time Remaining" text
 win.color = "89D154"
 win.text = "You win!"
 lose.color = "E32D2D"
