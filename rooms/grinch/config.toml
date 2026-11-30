@@ -40,7 +40,7 @@ text.color = "1A1A1A"
 
 [hint]
 default.amount = 5
-remaining.color = "FFFFFF" # Color of "Hints Remaining" text
-amount.color = "FFFFFF" # Color of the number next to "Hints Remaining: "
+remaining.color = "000000" # Color of "Hints Remaining" text
+amount.color = "000000" # Color of the number next to "Hints Remaining: "
 color = "000000" # Color of the hints when they appear
 select.color = "4FC6E0" # Color of the hint when its selected in the hint menu
