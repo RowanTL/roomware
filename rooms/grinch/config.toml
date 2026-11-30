@@ -11,7 +11,7 @@ clock.remaining.color = "FFFFFF" # Color of the "Time Remaining" text
 win.color = "89D154"
 win.text = "You win!"
 lose.color = "E32D2D"
-lose.text = "You lose!"
+lose.text = "Time is up!"
 video = "./grinch.mp4"
 
 [master]
@@ -19,7 +19,7 @@ background = "333333"
 noise = "./ping.ogg" # Sound to play when pinging
 time = 3600 # Must be a positive number in seconds
 log.path = "./../../game_stats.csv" # This is optional
-room.name = "Gingerbread"
+room.name = "Grinch"
 
 [frame]
 border = "D3D3D3"
