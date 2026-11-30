@@ -4,7 +4,7 @@
 # A # may be prepended to any of the color values.
 
 [player]
-background.image = "./grinch_background2.jpg"
+background.image = "./grinch_background3.jpg"
 background.color = "70DE31" # Does nothing if image is set
 clock.color = "FE81F8" # Color of the actual minute:second counter text
 clock.remaining.color = "FFFFFF" # Color of the "Time Remaining" text
