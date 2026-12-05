@@ -128,6 +128,24 @@ where you can change it.
 
 `hints.toml` holds pre-typed hints for the room read in order they are found in the file.
 
+Boxes that can be opened in any order can be grouped into a split, which shows as its own dropdown
+with a dropdown for each box inside it. A split is named `split_` followed by a number, and sits in
+the list where that split first appears in the file. Splits can be nested inside each other.
+
+```toml
+[split_1]
+box_name = "These can be opened in any order"
+
+[split_1.395]
+box_name = "Ornament Box"
+box_contents = "Sock puzzle piece"
+hint_1 = "Count the ornaments."
+
+[split_1.split_2.071]
+box_name = "Bow Box"
+hint_1 = "Stand back to see a code."
+```
+
 Paths inside either file, such as a video, a ping sound or a picture hint, are relative to the file
 they are written in. A `./picture.png` in `hints.toml` is the picture sitting next to `hints.toml`,
 wherever you keep it. Absolute paths work too. (There's even a button to preview the image).

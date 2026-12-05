@@ -13,24 +13,26 @@ hint_2 = "One suspect is carrying a cane and the other works close with reindeer
 box_name = "Room 2; Square present Box"
 box_contents = "Dry Erase Marker"
 
-[395]
+[no_lock2]
+box_name = "Room 2; Circle Present Box"
+box_contents = "Stuffed Moose"
+
+[split_1]
+box_name = "These can be opened in any order but they need to be opened to continue on"
+
+[split_1.395]
 box_name = "Room 2; Ornament Box"
 box_contents = "1/2 crossword, solid red sock puzzle piece"
 hint_1 = "Count the colored ornaments according to the box"
 hint_2 = "Count the red, silver, and white ornaments on the christmas tree to get your code."
 
-[071]
+[split_1.071]
 box_name = "Room 2; Bow Box"
 box_contents = "12/3 sighting"
 hint_1 = "The upside down characters will reveal a code. Stand back to see"
 hint_2 = "Trace the upside down characters with the markers and stand back to see a code."
 
-[no_lock2]
-box_name = "Room 2; Circle Present Box"
-box_contents = "Stuffed Moose"
-
-
-[STAR]
+[split_1.STAR]
 box_name = "Room 2; Big Blue Box"
 box_contents = "Grinch sighting note, directory"
 hint_1 = "Squeeze the moose."
