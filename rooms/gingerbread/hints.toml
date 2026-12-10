@@ -7,6 +7,7 @@ hint_1 = "Open up the blueberry pie."
 box_name = "Room 1; Top Left Drawer on Oven"
 box_contents = "Key for 1st door"
 hint_1 = "Look through the glass door. Use the braille to decode the word from the candy buttons." 
+hint_2 = "Look through the glass door. Use the braille from the pie to decode the word from the candy buttons." 
 
 [no_lock]
 box_name = "Room 1; Middle Left Drawer on Oven"
