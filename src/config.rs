@@ -207,7 +207,23 @@ fn output(root: &toml::Table, base: &Path, path: &str) -> Option<PathBuf> {
         .and_then(toml::Value::as_str)
         .map(str::trim)
         .filter(|value| !value.is_empty())
-        .map(|value| base.join(value))
+        .map(|value| home_relative(value).unwrap_or_else(|| base.join(value)))
+}
+
+/// Expands a leading `~` to the current user's home directory (`HOME`, or
+/// `USERPROFILE` on Windows). `None` when the path doesn't start with `~`.
+fn home_relative(value: &str) -> Option<PathBuf> {
+    let rest = value.strip_prefix('~')?;
+    let rest = if rest.is_empty() {
+        rest
+    } else {
+        rest.strip_prefix(['/', '\\'])?
+    };
+    let home = std::env::var_os("HOME")
+        .or_else(|| std::env::var_os("USERPROFILE"))
+        .filter(|home| !home.is_empty())?;
+
+    Some(PathBuf::from(home).join(rest))
 }
 
 /// CSS accepts hex colors of 3, 4, 6 or 8 digits.
